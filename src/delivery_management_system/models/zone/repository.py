@@ -29,8 +29,10 @@ class ZoneRepository:
     def get_by_name(self, nom: str) -> Zone|None:
         return self.session.get(Zone, nom)
 
-    def get_by_code(self, code_postal: str) -> Zone|None:
-        return self.session.get(Zone, code_postal)
+    def get_by_code(self, code_postal: str) -> List[Zone]:
+        statement = select(Zone).where(Zone.code_postal == code_postal)
+        return list(self.session.exec(statement).all())
+        # return self.session.get(Zone, code_postal)
 
     def get_all(self, offset: int|None, limit: int|None) -> List[Zone]:
         statement = select(Zone)
