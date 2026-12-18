@@ -31,6 +31,6 @@ class ZoneResponse(BaseModel):
     #à partir du model Zone
     model_config = ConfigDict(from_attributes=True)
 
-    id: uuid.UUID
+    id: uuid.UUID|None = Field(default=None)
     nom: str
     code_postal: str
