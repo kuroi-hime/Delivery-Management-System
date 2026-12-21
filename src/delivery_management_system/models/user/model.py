@@ -18,6 +18,7 @@ class User(SQLModel, table=True):
     )
     telephone: str = Field(
         index=True,
+        unique=True,
     )
     created_at: datetime.datetime = Field(
         default_factory=datetime.datetime.now,
