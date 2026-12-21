@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-
+from delivery_management_system.models.zone.router import router as zone_router
 app = FastAPI()
 
 """
@@ -15,3 +15,5 @@ sans bloquer le traitement des autres requêtes.
 @app.get("/")
 def root():
     return {"message": "Hello from delivery-management-system!"}
+
+app.include_router(zone_router)
