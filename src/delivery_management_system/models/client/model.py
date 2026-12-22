@@ -1,8 +1,6 @@
 import uuid
 from sqlmodel import Field, Relationship, SQLModel
 
-from delivery_management_system.models.user.model import User
-
 
 class Client(SQLModel, table=True):
     id: uuid.UUID | None = Field(
@@ -18,6 +16,6 @@ class Client(SQLModel, table=True):
     ville: str = Field(
         index=True,
     )
-    user: User = Relationship(
+    user: "User" = Relationship(
         sa_relationship_kwargs={"lazy": "joined"},
     )
