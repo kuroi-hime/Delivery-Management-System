@@ -23,6 +23,6 @@ class User(SQLModel, table=True):
     created_at: datetime.datetime = Field(
         default_factory=datetime.datetime.now,
     )
-    updated_at: datetime.datetime = Field(
+    updated_at: datetime.datetime|None = Field(
         default=None
     )

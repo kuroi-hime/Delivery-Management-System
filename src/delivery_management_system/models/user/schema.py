@@ -37,9 +37,9 @@ class UserResponse(BaseModel):
     # model_config pour permettre à sqlmodel de construire
     #à partir du model Zone
     model_config = ConfigDict(from_attributes=True)
-    id: uuid.UUID|None = Field(default=None)
+    id: uuid.UUID|None
     prenom: str
     nom: str
     telephone: PhoneNumber
     created_at: datetime
-    updated_at: datetime
+    updated_at: datetime|None
