@@ -170,6 +170,7 @@ source = { editable = "." }
 dependencies = [
     { name = "fastapi", extra = ["standard"] },
     { name = "pydantic-extra-types", extra = ["phonenumbers"] },
+    { name = "python-multipart" },
     { name = "sqlmodel" },
 ]
 
@@ -177,6 +178,7 @@ dependencies = [
 requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = ">=0.168.1" },
     { name = "pydantic-extra-types", extras = ["phonenumbers"], specifier = ">=2.11.1" },
+    { name = "python-multipart", specifier = ">=0.0.34" },
     { name = "sqlmodel", specifier = ">=0.0.50" },
 ]
 
