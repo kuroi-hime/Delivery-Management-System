@@ -9,6 +9,7 @@ from src.delivery_management_system.core.database import engine
 from src.delivery_management_system.models.zone.model import Zone
 from src.delivery_management_system.models.user.model import User
 from src.delivery_management_system.models.client.model import Client
+from src.delivery_management_system.models.permission.model import Permission
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
